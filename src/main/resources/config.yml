@@ -1,0 +1,30 @@
+
+# VanillaPlusMobsV2 Configuration
+
+enhanced-spawn-chance: 0.30
+
+# Red particle aura
+red-glow: true
+
+# Enhanced mob stats
+health-multiplier: 2.0
+damage-multiplier: 1.5
+
+# Bonus drops
+bonus-drops:
+  ZOMBIE:
+    rotten-flesh: 2
+    iron-ingot-chance: 0.05
+
+  SKELETON:
+    bone: 2
+    arrow: 2
+
+  CREEPER:
+    gunpowder: 2
+
+  SPIDER:
+    string: 2
+
+  ENDERMAN:
+    ender-pearl: 1
