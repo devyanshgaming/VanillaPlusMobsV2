@@ -1,0 +1,7 @@
+
+name: VanillaPlusMobsV2
+version: '${version}'
+main: com.devyanshgaming.vanillaplusmobs.VanillaPlusMobs
+api-version: '1.21'
+author: devyanshgaming
+description: Enhanced vanilla mobs with special abilities and bonus drops
